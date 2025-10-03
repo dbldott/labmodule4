@@ -1,0 +1,14 @@
+/Users/dbldott/Desktop/templates/lab4/lab4/bin/Debug/net9.0/lab4
+/Users/dbldott/Desktop/templates/lab4/lab4/bin/Debug/net9.0/lab4.deps.json
+/Users/dbldott/Desktop/templates/lab4/lab4/bin/Debug/net9.0/lab4.runtimeconfig.json
+/Users/dbldott/Desktop/templates/lab4/lab4/bin/Debug/net9.0/lab4.dll
+/Users/dbldott/Desktop/templates/lab4/lab4/bin/Debug/net9.0/lab4.pdb
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.AssemblyInfoInputs.cache
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.AssemblyInfo.cs
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.csproj.CoreCompileInputs.cache
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.dll
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/refint/lab4.dll
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.pdb
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/lab4.genruntimeconfig.cache
+/Users/dbldott/Desktop/templates/lab4/lab4/obj/Debug/net9.0/ref/lab4.dll
